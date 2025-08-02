@@ -1,0 +1,1 @@
+// pannellum.js placeholder - use versão real no ambiente de produção
